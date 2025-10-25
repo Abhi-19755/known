@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#con-1 {
+  background-image: url("https://images.pexels.com/photos/17767284/pexels-photo-17767284.jpeg");
+  height: 100vh;
+  width: 100vw;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+#box {
+  background-color: rgba(0, 0, 0, 0.522);
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.content {
+  margin: 20vh 0 0 10vw;
+}
+
+#card-con {
+  margin-top: 8rem;
+  margin-bottom: 9rem;
+}
+
+#con-3 {
+  margin-top: 8rem;
+}
+
+#ourteachers {
+  margin-top: 8rem;
+  margin-bottom: 8rem;
+}
+
+#reviews {
+  margin-top: 8rem;
+  margin-bottom: 8rem;
+}
+
+
+#Contact{
+    margin-bottom: 8rem;
+}
+
+.profession{
+    background-color: #8b97a9;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 2px;
+}
+
+.footbtn{
+    text-decoration: none;
+    color: white;
+        padding: 5px;
+
+}
+
+#footbtns{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+
+.review-card {
+  width: 420px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 28px 30px;
+  box-shadow: 0 0 0 6px rgba(0, 0, 0, 0.02), 0 6px 18px rgba(11, 22, 50, 0.06);
+}
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 8px solid #f2f2f2;
+}
+.name {
+  font-weight: 700;
+  font-size: 20px;
+  margin: 0;
+}
+.role {
+  color: #8b97a9;
+  font-size: 14px;
+  margin-top: 2px;
+}
+.review-text {
+  color: #6b6f76;
+  line-height: 1.7;
+  margin-top: 18px;
+  margin-bottom: 18px;
+}
+.stars svg {
+  width: 18px;
+  height: 18px;
+  margin-right: 6px;
+}
+.star-filled {
+  fill: #3f3fbf;
+}
+
+.right-container img{
+    width: 500px;
+    height: 400px;
+}
+
+#fblock3 input[type="text"]{
+    background-color: black;
+    border: none;
+    padding: 10px ;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+
+
+
+@media screen and (max-width: 1000px) {
+  #aboutcontent {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .left-content {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  #review-cards {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
